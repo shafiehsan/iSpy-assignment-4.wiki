@@ -1,4 +1,5 @@
-[**license**]https://github.com/shafiehsan/iSpy-assignment-4/wiki/Home/_edit(https://shafiehsan.com)  Welcome to the iSpy-assignment-4 wiki
+(https://shafiehsan.com)  Welcome to the iSpy-assignment-4 wiki
+[**license**][license](https://github.com/shafiehsan/iSpy-assignment-4/wiki/Home/_edit)
 
 # Introduction
 
